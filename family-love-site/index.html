@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Family Love</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <audio id="bgm" src="assets/music/bgm.mp3" loop></audio>
+
+  <section id="loading" class="page active">
+    <div class="loading-text">Loading...</div>
+  </section>
+
+  <section id="home" class="page home">
+    <div class="grain"></div>
+    <button id="musicBtn" class="music-btn" aria-label="music">♪</button>
+
+    <div class="home-title">
+      <div class="title-main">相亲相爱一家人</div>
+      <span>Family Love</span>
+    </div>
+
+    <button class="portal memory-portal" data-target="popupRoom">
+      <img src="assets/icons/memory-icon.jpg" alt="memory" />
+      <span>点我</span>
+    </button>
+
+    <button class="portal diary-portal" data-target="diaryRoom">
+      <img src="assets/icons/diary-icon.jpg" alt="diary" />
+      <span>点我</span>
+    </button>
+
+    <button class="portal phone-portal" data-target="phoneRoom">
+      <img src="assets/icons/chat-icon.jpg" alt="phone" />
+      <span>点我</span>
+    </button>
+
+    <div class="home-doodles" aria-hidden="true">
+      <div class="doodle sticker s1">谢家小队<br>快乐出发</div>
+      <div class="doodle sticker s2">今日宜：<br>相亲相爱 ♡</div>
+      <div class="doodle sticker s3">一家人就是<br>最好的礼物</div>
+      <div class="doodle text t1">★ 有笑有闹有饭香 ★</div>
+      <div class="doodle text t2">Family Love Forever!</div>
+      <div class="doodle icon i1">♡</div>
+      <div class="doodle icon i2">☁</div>
+      <div class="doodle icon i3">✦</div>
+      <div class="doodle icon i4">✿</div>
+    </div>
+
+  </section>
+
+  <section id="popupRoom" class="page room popup-room">
+    <div class="room-bg"></div>
+    <button class="back-btn" data-target="home">×</button>
+    <div class="room-label">Windows popup / 谢家相册</div>
+    <div id="popupStage"></div>
+    <button id="closeAll" class="close-all">close everything</button>
+  </section>
+
+  <section id="diaryRoom" class="page room diary-room">
+    <button class="back-btn" data-target="home">×</button>
+
+    <div class="diary-card cover">
+      <div class="small">family archive</div>
+      <h1>相亲相爱<br>一家人</h1>
+      <p>谢家小队 · permanent record</p>
+    </div>
+
+    <div class="diary-card diary-full">
+      <h2>谢家小队</h2>
+      <p>谢家小队不一般，</p>
+      <p>成员四位都很强。</p>
+      <br />
+      <p>爸爸丁华佬登场，</p>
+      <p>气场就像董事长。</p>
+      <p>表面不说心里想，</p>
+      <p>关键时刻他最扛。</p>
+      <br />
+      <p>妈妈欧阳娜最忙，</p>
+      <p>家里家外她都管。</p>
+      <p>温柔起来像小猫，</p>
+      <p>一瞪眼全场投降。</p>
+      <br />
+      <p>姐姐名叫谢佳蔚，</p>
+      <p>美萌可爱又聪慧。</p>
+      <p>偶尔精致偶尔累，</p>
+      <p>在家里最最尊贵。</p>
+      <br />
+      <p>弟弟谢承航上线，</p>
+      <p>调皮指数天天变。</p>
+      <p>安静不过三分钟，</p>
+      <p>快乐制造第一名。</p>
+      <br />
+      <p>一家四口齐亮相，</p>
+      <p>日子过得响当当。</p>
+      <p>有笑有闹有饭香，</p>
+      <p>谢家永远闪闪亮。</p>
+    </div>
+  </section>
+
+  <section id="phoneRoom" class="page room phone-room">
+    <button class="back-btn" data-target="home">×</button>
+    <div class="phone-title">the line is still open.</div>
+    <img class="big-phone" src="assets/icons/chat-icon.jpg" alt="phone" />
+    <div id="messageCloud"></div>
+    <form id="messageForm" class="message-form">
+      <input id="messageInput" maxlength="60" placeholder="任何你想输入的消息..." />
+      <button type="submit">send</button>
+    </form>
+    <div class="phone-note">saved messages never disappear.</div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
